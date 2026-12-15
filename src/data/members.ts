@@ -7,7 +7,7 @@ export type Member = {
 // https://www.trustandsafetyfoundation.org/tooling-research-committee
 // Update here when membership changes.
 export const coChairs: Member[] = [
-  { name: "Joseph Seering", role: "co-chair" },
+  { name: "Jason Radford", role: "co-chair" },
   { name: "Juliet Shen", role: "co-chair" },
 ];
 
@@ -19,7 +19,7 @@ export const members: Member[] = [
   { name: "Cyndie Demeocq" },
   { name: "David Vinson" },
   { name: "Himanshu Panday" },
-  { name: "Jason Radford" },
+  { name: "Joseph Seering" },
   { name: "Kalie Mayberry" },
   { name: "Neha Vijay Nair" },
   { name: "Oluwatooni Ajayi" },
