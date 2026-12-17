@@ -13,7 +13,6 @@ export const coChairs: Member[] = [
 
 export const members: Member[] = [
   { name: "Abhishek Shrivastava" },
-  { name: "Arnika Singh" },
   { name: "Cameron Martel" },
   { name: "Colin McCracken" },
   { name: "Cyndie Demeocq" },
@@ -25,7 +24,6 @@ export const members: Member[] = [
   { name: "Oluwatooni Ajayi" },
   { name: "Paul Snyder" },
   { name: "Roya Pakzad" },
-  { name: "Sally Lait" },
   { name: "Srik Gorthy" },
   { name: "Swapneel Mehta" },
 ];
